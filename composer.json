@@ -1,0 +1,16 @@
+{
+    "name": "alfeelsham/wallet",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Alfeelsham\\Wallet\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Sham",
+            "email": "shamalfeel@30gmail.com"
+        }
+    ],
+    "require": {}
+}
